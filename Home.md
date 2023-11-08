@@ -39,7 +39,7 @@ payload: {
     is_completed: 0 | 1
 }
 ```
-## GET  
+# GET  
 ##  /root
 Prints "Hello, World!"
 ##  /users
